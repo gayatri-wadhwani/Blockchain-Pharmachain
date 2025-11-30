@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Verify a Drug - PharmaChain</title>
+    <link rel="stylesheet" href="style.css" />
+    <script
+      src="https://cdn.jsdelivr.net/npm/ethers@5/dist/ethers.umd.min.js"
+      type="application/javascript"
+    ></script>
+    <!-- Load your config file next -->
+    <script src="config.js"></script>
+  </head>
+  <body>
+    <header>
+      <h1>
+        <a href="index.html" style="color: inherit; text-decoration: none"
+          >PharmaChain</a
+        >
+      </h1>
+      <button id="connect-wallet">Connect Wallet</button>
+    </header>
+
+    <main class="container">
+      <div class="card verification-section">
+        <h2>Verify Drug Authenticity</h2>
+        <p>
+          Enter a Drug ID below to retrieve its complete, unchangeable history
+          from the blockchain.
+        </p>
+        <div class="input-group">
+          <input
+            type="text"
+            id="drugIdInput"
+            placeholder="Enter Drug ID here..."
+          />
+          <button id="verify-button">Verify Now</button>
+        </div>
+
+        <div id="verification-result">
+          <p style="text-align: center; color: #a0aec0; margin-top: 2rem">
+            Results will be displayed here.
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <p>&copy; 2025 PharmaChain Project. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
